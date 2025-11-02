@@ -13,7 +13,6 @@ function App() {
 
   return (
     <View style={styles.container}>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <NewAppScreen templateFileName="App.tsx" />
     </View>
   );
@@ -22,7 +21,8 @@ function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-  },
+    color:"red"
+  }
 });
 
 export default App;
